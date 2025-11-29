@@ -107,7 +107,11 @@ npm run dev
 ---
 
 ## 📸 Screenshots (UI Layout)
+                                                               ----Home Page-----
 <img width="1919" height="699" alt="Screenshot 2025-11-29 184648" src="https://github.com/user-attachments/assets/afb4a813-67b7-47fe-9631-6fe2d81c645b" />
+                                                               -----EDIT Page------
+<img width="1919" height="746" alt="Screenshot 2025-11-29 185210" src="https://github.com/user-attachments/assets/578f44e0-d85d-47ac-bd47-c6da1966fff3" />
+
 
 
 ### Dashboard Table View
